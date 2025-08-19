@@ -1,0 +1,61 @@
+.menu{
+    .title{
+        margin: 0 170px 0;
+        margin-top: 120px;
+        color: $bg-py;
+    }
+    .title__description{
+        margin-bottom: 25px;
+    }
+    p{
+        color: $by;
+        width: 748px;
+        font-weight: 500;
+        margin: 0 auto;
+    }
+    &__wrapper{
+        display: grid;
+        width: 360px;
+        grid-template-columns: repeat(3, 1fr);
+        margin-top: 60px;
+        gap: 30px;
+    }
+    &__card{
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+    &__image{
+        img{
+            width: 360px;
+            border-radius: 25px 10px;
+        }
+    }
+    &__body{
+        p{
+            width: 300px;
+            margin: 0 auto;
+            margin: 20px 25px;
+        }
+        button{
+            margin: 20px 25px;
+            width: 36px;
+            height: 34px;
+            border-radius: 5px;
+            background: $bg-py;
+            color: white;
+        }
+    }
+    &__price{
+        display: flex;
+        justify-content: space-between;
+        margin: 20px 25px;
+        font-size: 25px;
+
+    }
+    .btn{
+        margin: 50%;
+        width: 142px;
+        margin-top: 50px;
+    }
+}

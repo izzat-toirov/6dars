@@ -1,0 +1,36 @@
+
+.about{
+   &__wrapper{
+    display: flex;
+    gap: 98px;
+   }
+
+    &__image{
+        img{
+            width: 555px;
+            height: 500px;
+        }
+    }
+    &__content{
+        width: 45%;
+        // height: 315px;
+        margin: 100px 0 0;
+        h3{
+            color: $bg-py;
+            margin: 0 0 10px;
+            text-transform: uppercase;
+            font-weight: 500;
+        }
+        h1{
+            width: 487px;
+            height: 112px;
+            color: $bg-sy;
+            margin: 0 0 30px;
+            font-size: 31.25px;
+        }
+        p{
+            color: $by;
+            margin: 0 0 29px;
+        }
+    }
+}
